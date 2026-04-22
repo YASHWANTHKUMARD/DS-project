@@ -1,0 +1,118 @@
+{
+  "best_model": "GradientBoosting",
+  "feature_cols": [
+    "Store",
+    "Holiday_Flag",
+    "Temperature",
+    "Fuel_Price",
+    "CPI",
+    "Unemployment",
+    "Year",
+    "Month",
+    "WeekOfYear",
+    "Quarter",
+    "Month_sin",
+    "Month_cos",
+    "Week_sin",
+    "Week_cos",
+    "Prev_Week_Sales",
+    "Prev4Week_Sales",
+    "Rolling4_Mean"
+  ],
+  "best_rmse": 66336.82,
+  "best_r2": 0.9709,
+  "train_size": 5148,
+  "test_size": 1287,
+  "all_model_results": {
+    "LinearRegression": {
+      "rmse": 104938.74,
+      "r2": 0.9272,
+      "cv_r2": 0.9177
+    },
+    "Ridge": {
+      "rmse": 104691.39,
+      "r2": 0.9276,
+      "cv_r2": 0.9178
+    },
+    "RandomForest": {
+      "rmse": 68468.21,
+      "r2": 0.969,
+      "cv_r2": 0.9597
+    },
+    "GradientBoosting": {
+      "rmse": 66336.82,
+      "r2": 0.9709,
+      "cv_r2": 0.9534
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "Prev_Week_Sales",
+      "importance": 0.82658
+    },
+    {
+      "feature": "Prev4Week_Sales",
+      "importance": 0.102505
+    },
+    {
+      "feature": "WeekOfYear",
+      "importance": 0.025364
+    },
+    {
+      "feature": "Rolling4_Mean",
+      "importance": 0.020273
+    },
+    {
+      "feature": "Week_cos",
+      "importance": 0.00698
+    },
+    {
+      "feature": "Holiday_Flag",
+      "importance": 0.002835
+    },
+    {
+      "feature": "Week_sin",
+      "importance": 0.002774
+    },
+    {
+      "feature": "Temperature",
+      "importance": 0.002172
+    },
+    {
+      "feature": "Store",
+      "importance": 0.001797
+    },
+    {
+      "feature": "Unemployment",
+      "importance": 0.001618
+    },
+    {
+      "feature": "Fuel_Price",
+      "importance": 0.001467
+    },
+    {
+      "feature": "CPI",
+      "importance": 0.001395
+    },
+    {
+      "feature": "Month_sin",
+      "importance": 0.001252
+    },
+    {
+      "feature": "Month",
+      "importance": 0.001249
+    },
+    {
+      "feature": "Month_cos",
+      "importance": 0.00088
+    },
+    {
+      "feature": "Year",
+      "importance": 0.000619
+    },
+    {
+      "feature": "Quarter",
+      "importance": 0.00024
+    }
+  ]
+}
